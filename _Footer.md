@@ -1,1 +1,1 @@
-[Markhor ATMS](https://markhor-atms.com/) is a registered trademark of [Firechip'](http://www.firechip.srl/).
+[Markhor ATMS](https://markhor-atms.com/) is a registered trademark of [Firechip](http://www.firechip.srl/).
