@@ -1,6 +1,3 @@
-MQTT Specifications
-===================
-
 Introduction
 ------------
 
